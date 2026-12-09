@@ -25,7 +25,7 @@
 
 - **Authentic Frutiger Aero / Windows Vista Glass UI** — Translucent Aero window borders, Aurora wallpaper, Start orb, classic Start Menu, Quick Launch bar, taskbar with active window tracking, live system tray clock, and interactive shutdown screen.
 - **Full Desktop Window Manager** — Drag, resize, minimize, maximize, focus z-index layering, and smooth window open/close animations.
-- **11 Built-In Interactive Apps** — Including an interactive Command Prompt, tabbed Internet Explorer, File Explorer, Web Audio API Media Player, Image Viewer, Text Editor, and Windows Experience Index (WEI) System Properties.
+- **13 Built-In Interactive Apps** — Including playable **Windows Vista Minesweeper** (`Buscaminas`), a full **Vista Standard Calculator** (`Calculadora`) with keyboard & memory support, interactive Command Prompt, tabbed Internet Explorer, File Explorer, Web Audio API Media Player, Image Viewer, Text Editor, and Windows Experience Index (WEI) System Properties.
 - **Zero Build Step & Zero Dependencies** — Everything (styles, custom Frutiger Aero SVG icons, window manager, Web Audio synth, and content) lives in a single self-contained [`index.html`](./index.html). Open it in any browser or deploy straight to GitHub Pages / Vercel.
 
 ---
@@ -42,9 +42,18 @@
 | **Media Player** | Built-in Web Audio API ambient synthesizer with live playback controls |
 | **Image Viewer** | Gallery viewer featuring classic wallpapers and project screenshots |
 | **Text Editor (Notepad)** | Editable Vista Notepad preloaded with `vision.txt` |
+| **Buscaminas (Minesweeper)** | Classic Windows Vista Minesweeper with Beginner (9×9) & Intermediate (12×12) modes, safe first click, chord reveal, flag toggle, live timer, and Web Audio SFX |
+| **Calculadora (Calculator)** | Authentic Vista Standard Calculator with keyboard shortcuts, memory keys (`MC`/`MR`/`MS`/`M+`/`M−`), `√`, `%`, `1/x`, and expression preview |
 | **System Properties** | Classic Windows Experience Index (WEI) view displaying skill scores |
 | **INVENTA Case Study** | Deep-dive interactive product case study window |
 | **Contact** | Direct links to LinkedIn, GitHub, and email |
+
+<br />
+
+<div align="center">
+  <img src="./preview-apps.png" alt="Playable Windows Vista Minesweeper (Buscaminas) and Calculator (Calculadora) running side by side" width="100%" />
+  <sub>Playable Windows Vista <strong>Buscaminas</strong> &amp; <strong>Calculadora</strong> running side by side inside the desktop</sub>
+</div>
 
 ### Try the Built-In Terminal (`Command Prompt`)
 
@@ -58,6 +67,8 @@ Double-click **Command Prompt** on the live desktop at **[juzaki.is-a.dev](https
 | `skills` | Show Windows Experience Index (WEI) skill ratings |
 | `dir` | List virtual `C:\Users\Jose\Documents` files |
 | `cat vision.txt` | Read the Tech Lead manifesto |
+| `calc` | Launch the Windows Vista Calculator |
+| `minesweeper` | Launch Windows Vista Minesweeper (`Buscaminas`) |
 | `contact` | Show GitHub, LinkedIn, and email links |
 | `ver` / `cls` / `exit` | OS version, clear screen, or close terminal |
 
@@ -96,7 +107,7 @@ Because there is no build toolchain or framework lock-in, you can customize and 
 
 If you enjoy the Frutiger Aero nostalgia or use this project as inspiration for your own portfolio, consider giving it a **Star** — it really helps!
 
-Pull requests, UI refinements, and new classic Vista mini-apps (like Minesweeper or Calculator) are always welcome.
+Pull requests, UI refinements, and new classic Vista mini-apps (like Paint or Solitaire) are always welcome.
 
 ---
 
