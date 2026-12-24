@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portafolio interactivo de José González · Product Manager & Tech Lead (Fintech, SaaS B2B e IA): Kuota, Auditoría Kuota, MakroLab Alemania, Free Mind e INVENTA.">
+<meta name="description" content="Portafolio interactivo de José González · Co-founder &amp; CTO @ Kuota (Fintech B2B, IA, Android &amp; Rust): Kuota, Auditoría Kuota, VigiaCall, RustChrome, MakroLab Alemania, Free Mind, INVENTA.AI y God's Eye View.">
 <title>José González — Portafolio</title>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
@@ -1214,29 +1214,29 @@ a{ color: var(--azul); }
    ============================================================ */
 const DATA = {
   nombre: 'José González',
-  titulo: 'Product Manager & Tech Lead · Fintech, SaaS B2B e IA',
-  bio: 'Soy un Product Manager y Tech Lead enfocado en construir productos digitales de alto impacto end-to-end. Combino estrategia de negocio, arquitectura técnica, diseño UI/UX e Inteligencia Artificial en ecosistemas Fintech y SaaS B2B. Lidero el producto y la ingeniería detrás de Kuota (infraestructura de cobros B2B en Perú al 1% vía 360pay con portal técnico auditado en Archify), Free Mind (compañero gamificado y comunidad segura de bienestar universitario), MakroLab (simulación macroeconómica y Machine Learning con datos oficiales de Alemania) e INVENTA (SaaS de IA predictiva para compras e inventarios).',
+  titulo: 'Co-founder & CTO @ Kuota · Product & Tech Lead (Fintech, IA & Rust)',
+  bio: 'Soy Co-founder & CTO en Kuota, Product Manager y Tech Lead enfocado en construir productos digitales de alto impacto end-to-end. Combino estrategia de negocio, arquitectura técnica, sistemas nativos e Inteligencia Artificial en Fintech, SaaS B2B y software de escritorio/móvil. Lidero Kuota (POS Android, Kuota Studio y Agentic Commerce con Yape/Plin y 360pay en Perú, más su portal técnico auditado en Archify), VigiaCall (Caller ID y escudo anti-spam en Android con motor en Rust), RustChrome (navegador desktop en Rust), MakroLab Alemania (simulador macro y ML), Free Mind (bienestar universitario), INVENTA.AI (compras B2B con IA) y God\'s Eye View (globo 3D en tiempo real).',
   skills: [
-    { nombre: 'Product Management & Scrum',   score: 5.8 },
-    { nombre: 'Fintech & Pagos B2B',          score: 5.6 },
-    { nombre: 'Arquitectura & Seguridad',     score: 5.2 },
-    { nombre: 'IA Aplicada & Data/ML',        score: 4.9 },
-    { nombre: 'React · TypeScript · Node.js', score: 4.8 },
+    { nombre: 'Product & Fintech B2B',          score: 5.8 },
+    { nombre: 'Arquitectura, Seguridad & Cloud',score: 5.5 },
+    { nombre: 'TypeScript · React · Next.js',   score: 5.3 },
+    { nombre: 'Rust · Kotlin · Python',         score: 5.2 },
+    { nombre: 'IA Aplicada, Agentes & ML',      score: 5.1 },
   ],
   projects: [
     {
       id: 'kuota',
       icon: 'shield',
       nombre: 'Kuota',
-      subtitulo: 'Infraestructura de Cobros B2B con QR y Link (1% vs 3.5%)',
+      subtitulo: 'Terminal Android, Kuota Studio y Agentic Commerce (UCP/MCP/AP2)',
       destacado: true,
       badge: '⭐ FINTECH B2B · EN PRODUCCIÓN',
-      desc: 'Fintech B2B para comercios en Perú que reduce comisiones de 3.5% a 1% + IGV cobrando con QR o link vía 360pay (Yape, Plin y banca local), con liquidación en 48 h hábiles y calculadora interactiva de ahorro.',
-      tags: ['Fintech B2B', 'Pagos 360pay', 'React & TypeScript', 'Product & Tech Lead'],
+      desc: 'Plataforma operativa y de cobros para comercios y mypes en Perú: app móvil Android con validador Yape/Plin, Kuota Studio en PC, Agentic Commerce (UCP, MCP y AP2) y cobros con QR/link al 1% + IGV vía 360 Pay sobre Vercel Fluid Compute y Supabase.',
+      tags: ['Fintech B2B', 'Agentic Commerce', 'Android & TypeScript', 'Supabase & Vercel'],
       url: 'https://www.kuota.pro',
       urlLabel: 'Abrir Kuota.pro ↗',
-      secondaryUrl: 'https://auditoria-archify.vercel.app',
-      secondaryLabel: 'Portal Técnico ↗'
+      secondaryUrl: 'https://github.com/Juzakito/kuota-app',
+      secondaryLabel: 'GitHub Repo ↗'
     },
     {
       id: 'archify',
@@ -1248,7 +1248,37 @@ const DATA = {
       url: 'https://auditoria-archify.vercel.app',
       urlLabel: 'Abrir Portal ↗',
       secondaryUrl: 'https://github.com/Kuota-inc/kuota-app',
-      secondaryLabel: 'GitHub Repo ↗'
+      secondaryLabel: 'GitHub Org ↗'
+    },
+    {
+      id: 'vigiacall',
+      icon: 'phone',
+      nombre: 'VigiaCall',
+      subtitulo: 'Caller ID, Anti-Spam y Escudo SMS Anti-Phishing (Android + Rust)',
+      desc: 'Identificador de llamadas en vivo, bloqueo avanzado de spam/estafas y escudo SMS anti-phishing para Android (v3.0). Construido con motor nativo en Rust, Jetpack Compose y backend en Cloudflare Workers + D1 / Supabase.',
+      tags: ['Kotlin & Compose', 'Rust Core', 'Cloudflare D1', 'Supabase'],
+      ieTab: 'vigiacall',
+      ieLabel: 'Ver Ficha Técnica 🪟'
+    },
+    {
+      id: 'rustchrome',
+      icon: 'ie',
+      nombre: 'RustChrome',
+      subtitulo: 'Navegador Desktop Rápido y Privado Escrito en Rust',
+      desc: 'Navegador de escritorio ligero con experiencia familiar a Chrome escrito en Rust nativo (Win32/WebView2 en Windows y GTK3/WebKitGTK en Linux), enfocado en arranque instantáneo, bajo consumo y privacidad.',
+      tags: ['Rust', 'Win32 / WebView2', 'GTK3 / WebKitGTK', 'Privacidad'],
+      ieTab: 'rustchrome',
+      ieLabel: 'Ver Ficha Técnica 🪟'
+    },
+    {
+      id: 'makrolab',
+      icon: 'projects',
+      nombre: 'MakroLab · Laboratorio Macro de Alemania',
+      subtitulo: 'Simulador de Equilibrio General IS-LM, OA-DA, Monte Carlo y ML',
+      desc: 'Simulador macroeconómico en un solo HTML sin dependencias con datos reales de Destatis, BCE, Eurostat y FRED: IS-LM, OA-DA, Mundell-Fleming, Ley de Okun, tornado, Monte Carlo, Schuldenbremse (Art. 115 GG) y pipeline ML supervisado.',
+      tags: ['Econometría & ML', 'Python & JS', 'Single-File HTML', 'Vercel'],
+      url: 'https://macro-alemania.vercel.app/#t=islm',
+      urlLabel: 'Abrir Simulador ↗'
     },
     {
       id: 'freemind',
@@ -1256,30 +1286,30 @@ const DATA = {
       nombre: 'Free Mind — Jardín de Autocuidado',
       subtitulo: 'SaaS B2B y Compañero Gamificado de Bienestar Estudiantil',
       desc: 'Espacio cálido y anónimo para universitarios: jardín interactivo con compañero virtual evolutivo, seguimiento diario de hábitos y ánimo, comunidad segura, protocolo I-CARE y vinculación institucional.',
-      tags: ['SaaS B2B', 'Salud Mental & IA', 'Gamificación', 'React'],
+      tags: ['SaaS B2B', 'Salud Mental & IA', 'React 19 & Vite', 'Vercel'],
       url: 'https://freemind-app.vercel.app/app/jardin',
       urlLabel: 'Abrir Jardín ↗'
     },
     {
-      id: 'makrolab',
-      icon: 'projects',
-      nombre: 'MakroLab · Laboratorio Macro de Alemania',
-      subtitulo: 'Simulador de Equilibrio General IS-LM, OA-DA y Schuldenbremse',
-      desc: 'Simulador macroeconómico de Alemania con datos oficiales de Destatis, BCE y Eurostat: equilibrio conjunto IS-LM y OA-DA, regla fiscal constitucional (Art. 115 GG), Ley de Okun y proyecciones con Machine Learning.',
-      tags: ['Econometría & Data', 'Machine Learning', 'Simulación Interactiva', 'Visualización'],
-      url: 'https://macro-alemania.vercel.app/#t=islm',
-      urlLabel: 'Abrir Simulador ↗'
-    },
-    {
       id: 'inventa',
       icon: 'inventa',
-      nombre: 'INVENTA',
+      nombre: 'INVENTA.AI',
       subtitulo: 'El Cerebro de Compras para tu Empresa',
-      desc: 'Plataforma SaaS impulsada por IA diseñada para optimizar la gestión de inventarios, anticipar la demanda y automatizar compras empresariales.',
-      tags: ['SaaS B2B', 'IA Predictiva', 'Product Management', 'Tech Lead'],
-      url: 'https://inventa-dpzedgxep-juzaki.vercel.app/',
+      desc: 'Plataforma SaaS B2B impulsada por IA diseñada para optimizar la gestión de inventarios, anticipar la demanda y automatizar decisiones de compras empresariales (Next.js, Prisma y Capacitor).',
+      tags: ['Next.js & Prisma', 'IA Predictiva', 'SaaS B2B', 'Capacitor'],
+      url: 'https://inventa-ai-nine.vercel.app',
       urlLabel: 'Abrir en vivo ↗',
       caseStudyApp: 'inventa'
+    },
+    {
+      id: 'godseye',
+      icon: 'computer',
+      nombre: "God's Eye View",
+      subtitulo: 'Globo 3D OSINT en Tiempo Real con Control por Voz IA',
+      desc: 'Simulador de satélite sobre un globo 3D fotorrealista alimentado con fuentes públicas en tiempo real: vuelos, barcos, satélites, sismos, tráfico y cámaras públicas con agente de voz IA manos libres.',
+      tags: ['Globo 3D', 'OSINT Tiempo Real', 'Voice AI', 'Vite & JS'],
+      ieTab: 'godseye',
+      ieLabel: 'Ver Ficha Técnica 🪟'
     }
   ],
   socials: {
@@ -1660,7 +1690,7 @@ const clamp = (v, min, max) => Math.min(Math.max(v, min), max);
 // 1. Projects
 function renderProjects(){
   return `
-    <div class="addr-bar">${svgIcon('projects', 18)}<span>Escritorio ▸ Projects (${DATA.projects.length} productos en vivo · Fintech, SaaS &amp; IA)</span></div>
+    <div class="addr-bar">${svgIcon('projects', 18)}<span>Escritorio ▸ Projects (${DATA.projects.length} productos · Fintech, Sistemas Rust, SaaS &amp; IA)</span></div>
     <div class="proj-grid">
       ${DATA.projects.map(p => `
         <article class="proj-card ${p.destacado ? 'proj-featured' : ''}">
@@ -1677,7 +1707,9 @@ function renderProjects(){
           <div class="proj-actions">
             ${p.url && p.url !== '#'
               ? `<a class="proj-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || 'Abrir en vivo ↗')}</a>`
-              : `<span class="proj-link proj-soon">En producción</span>`}
+              : p.ieTab
+                ? `<button class="proj-link proj-btn-case" onclick="openIETab('${esc(p.ieTab)}')">${esc(p.ieLabel || 'Ver Ficha 🪟')}</button>`
+                : `<span class="proj-link proj-soon">En desarrollo</span>`}
             ${p.secondaryUrl
               ? `<a class="proj-link proj-btn-case" href="${esc(p.secondaryUrl)}" target="_blank" rel="noopener">${esc(p.secondaryLabel || 'Ver más ↗')}</a>`
               : ''}
@@ -1782,7 +1814,10 @@ function renderInventa(){
         <span class="inv-tech">UX/UI</span>
         <span class="inv-tech">Agile</span>
         <span class="inv-tech">Cloud</span>
-        <span class="inv-tech">React</span>
+        <span class="inv-tech">Next.js</span>
+        <span class="inv-tech">TypeScript</span>
+        <span class="inv-tech">Prisma</span>
+        <span class="inv-tech">Capacitor</span>
         <span class="inv-tech">Vercel</span>
         <span class="inv-tech">GitHub</span>
       </div>
@@ -1827,7 +1862,7 @@ function renderInventa(){
 
     <!-- BOTONES CTA -->
     <div class="inv-actions">
-      <a class="inv-btn inv-btn-primary" href="https://inventa-dpzedgxep-juzaki.vercel.app/" target="_blank" rel="noopener">🚀 Ver Proyecto</a>
+      <a class="inv-btn inv-btn-primary" href="https://inventa-ai-nine.vercel.app" target="_blank" rel="noopener">🚀 Ver Proyecto</a>
       <a class="inv-btn inv-btn-secondary" onclick="openApp('contact')" style="cursor:pointer">✉️ Contactar</a>
       <a class="inv-btn inv-btn-dark" href="https://github.com/Juzakito" target="_blank" rel="noopener">${svgIcon('github',14)} GitHub</a>
     </div>
@@ -1856,12 +1891,15 @@ function renderAbout(){
 
 // 3. Internet Explorer
 const IE_TABS = [
-  { id: 'kuota',    label: '💳 Kuota.pro' },
-  { id: 'archify',  label: '🏗️ Auditoría Kuota' },
-  { id: 'freemind', label: '🌱 Free Mind' },
-  { id: 'makrolab', label: '📊 MakroLab DE' },
-  { id: 'inventa',  label: '🧠 INVENTA' },
-  { id: 'github',   label: '🐙 GitHub @Juzakito' },
+  { id: 'kuota',      label: '💳 Kuota.pro' },
+  { id: 'archify',    label: '🏗️ Auditoría Kuota' },
+  { id: 'vigiacall',  label: '🛡️ VigiaCall' },
+  { id: 'rustchrome', label: '🦀 RustChrome' },
+  { id: 'makrolab',   label: '📊 MakroLab DE' },
+  { id: 'freemind',   label: '🌱 Free Mind' },
+  { id: 'inventa',    label: '🧠 INVENTA.AI' },
+  { id: 'godseye',    label: '🌐 God\'s Eye' },
+  { id: 'github',     label: '🐙 GitHub @Juzakito' },
 ];
 
 const IE_PAGES = {
@@ -1869,16 +1907,17 @@ const IE_PAGES = {
     url: 'https://www.kuota.pro',
     html: `
       <div class="ie-hero">
-        <h2>Kuota Payments — Cobra con QR y Link pagando 1% en vez de 3.5%</h2>
-        <p>Fintech B2B diseñada para comercios en Perú que permite cobrar con QR o link desde la app bancaria del cliente (Yape, Plin, BCP, BBVA, Interbank y Scotiabank vía 360pay) pagando 1% + IGV con liquidación en 48 h hábiles.</p>
-        <p><b>Producto:</b> Calculadora interactiva de ahorro mensual/anual frente a POS tradicional (3.5%), preguntas frecuentes normativas y flujo de waitlist / agendamiento comercial.</p>
+        <h2>Kuota — POS Android, Kuota Studio y Agentic Commerce (Perú)</h2>
+        <p>Plataforma operativa y fintech B2B diseñada para comercios y mypes en Perú. Combina app Android ligera (terminal de ventas + validador automático Yape/Plin), Kuota Studio en PC (catálogo, boletas, WhatsApp y analítica) y Agentic Commerce (protocolos UCP, MCP y AP2) con cobros al 1% + IGV vía 360 Pay.</p>
+        <p><b>Arquitectura en producción:</b> Backend sobre Vercel Fluid Compute + PostgreSQL Dual-Pool (Supabase), cumplimiento de Ley 29733 y portal técnico auditado.</p>
         <div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
           <a class="ie-big-link" href="https://www.kuota.pro" target="_blank" rel="noopener">Abrir kuota.pro en vivo ↗</a>
+          <a class="ie-big-link" href="https://github.com/Juzakito/kuota-app" target="_blank" rel="noopener">Ver repo Juzakito/kuota-app ↗</a>
           <a class="ie-big-link" href="https://auditoria-archify.vercel.app" target="_blank" rel="noopener">Ver Portal Técnico ↗</a>
         </div>
       </div>
       <div style="font-size:12px; color:#527494; line-height:1.6; margin-top:10px;">
-        <b>Especificaciones:</b> Producto Fintech B2B en fase piloto (Lima, Perú), cumplimiento de Ley 29733 y ecosistema modular (Payments, Compradores, Proveedores).
+        <b>Especificaciones:</b> Producto Fintech B2B en producción (Lima, Perú), ecosistema modular (Android POS, Kuota Studio, Agentic Commerce) y liquidación CCI.
       </div>`
   },
   archify: {
@@ -1894,7 +1933,39 @@ const IE_PAGES = {
         </div>
       </div>
       <div style="font-size:12px; color:#527494; line-height:1.6; margin-top:10px;">
-        <b>Stack documentado:</b> Flutter / Dart, React Native, React / TypeScript, Node.js / Express 5, PostgreSQL / SQLite, HMAC-SHA256 (360Pay), Didit KYC, Google Play Integrity y validación SUNAT RUC.
+        <b>Stack documentado:</b> Kotlin/Android, React / TypeScript, Node.js / Express 5, PostgreSQL / Supabase, HMAC-SHA256 (360Pay), Didit KYC, Google Play Integrity y validación SUNAT RUC.
+      </div>`
+  },
+  vigiacall: {
+    url: 'https://github.com/Juzakito',
+    html: `
+      <div class="ie-hero">
+        <h2>VigiaCall v3.0 — Caller ID, Anti-Spam y Escudo SMS (Android + Rust)</h2>
+        <p>Aplicación Android nativa enfocada en proteger a usuarios frente a llamadas de spam, estafas telefónicas y SMS phishing sin anuncios ni suscripciones. Combina interfaz moderna en Jetpack Compose con un núcleo nativo compilado en Rust para clasificación local de ultra baja latencia.</p>
+        <p><b>Arquitectura:</b> Motor Rust + Android CallScreeningService, escudo heurístico SMS anti-phishing y backend cloud real en Cloudflare Workers + D1 con compatibilidad Supabase.</p>
+        <div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
+          <button class="ie-big-link" style="border:none; cursor:pointer;" onclick="openApp('contact')">Solicitar Demo / Acceso ✉️</button>
+          <a class="ie-big-link" href="https://github.com/Juzakito" target="_blank" rel="noopener">Ver Perfil @Juzakito ↗</a>
+        </div>
+      </div>
+      <div style="font-size:12px; color:#527494; line-height:1.6; margin-top:10px;">
+        <b>Stack:</b> Kotlin (Jetpack Compose), Rust (motor nativo), Cloudflare Workers + D1, Supabase / PLpgSQL · Repositorio privado activo.
+      </div>`
+  },
+  rustchrome: {
+    url: 'https://github.com/Juzakito',
+    html: `
+      <div class="ie-hero">
+        <h2>RustChrome — Navegador Desktop Rápido y Privado en Rust</h2>
+        <p>Navegador de escritorio multiplataforma escrito en Rust con ergonomía familiar a Chrome, diseñado para arranque inmediato, mínima huella de memoria y privacidad por defecto sin telemetría.</p>
+        <p><b>Arquitectura multiplataforma:</b> Contenedor nativo Win32 + WebView2 en Windows y GTK3 + WebKitGTK en Linux, arquitectura modular en workspace de crates Rust.</p>
+        <div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
+          <button class="ie-big-link" style="border:none; cursor:pointer;" onclick="openApp('contact')">Consultar Arquitectura ✉️</button>
+          <a class="ie-big-link" href="https://github.com/Juzakito" target="_blank" rel="noopener">Ver Perfil @Juzakito ↗</a>
+        </div>
+      </div>
+      <div style="font-size:12px; color:#527494; line-height:1.6; margin-top:10px;">
+        <b>Stack:</b> Rust (workspace de crates), Win32/WebView2, GTK3/WebKitGTK, HTML/CSS para chrome UI · Repositorio privado activo.
       </div>`
   },
   freemind: {
@@ -1903,7 +1974,7 @@ const IE_PAGES = {
       <div class="ie-hero">
         <h2>Free Mind — Tu Nido de Autocuidado (Jardín Universitario)</h2>
         <p>Plataforma SaaS B2B de bienestar emocional y apoyo anónimo para universitarios. Integra un jardín interactivo con compañero virtual evolutivo, registro diario de ánimo y hábitos, comunidad segura y el protocolo I-CARE de rescate institucional.</p>
-        <p><b>Experiencia /app/jardin:</b> Gestión de vitales del compañero (Salud, Comida, Ánimo), rachas, energía diaria, atributos de evolución (Lógica, Calma, Energía, Vínculo), acceso institucional (ESEN) y conexión con psicólogos y Línea 113.</p>
+        <p><b>Experiencia /app/jardin:</b> Gestión de vitales del compañero (Salud, Comida, Ánimo), rachas, energía diaria, atributos de evolución (Lógica, Calma, Energía, Vínculo), acceso institucional y conexión con psicólogos y Línea 113.</p>
         <a class="ie-big-link" href="https://freemind-app.vercel.app/app/jardin" target="_blank" rel="noopener">Abrir Jardín en vivo ↗</a>
       </div>`
   },
@@ -1912,20 +1983,20 @@ const IE_PAGES = {
     html: `
       <div class="ie-hero">
         <h2>MakroLab — Laboratorio Macroeconómico de Alemania</h2>
-        <p>Simulador interactivo de equilibrio general para la economía alemana con datos oficiales de Destatis, BCE, Eurostat y la Bundesagentur für Arbeit.</p>
-        <p><b>Módulos analíticos (10 pestañas):</b> Equilibrio conjunto IS-LM (α = 1,47), OA-DA, tipo de cambio (Mundell-Fleming), trayectoria, Ley de Okun, incertidumbre, política óptima, comparador de escenarios, regla fiscal Schuldenbremse (Art. 115 GG / Maastricht) y previsión con Machine Learning.</p>
+        <p>Simulador interactivo en un solo HTML sin dependencias externas para la economía alemana, alimentado con series reales de Destatis, BCE (incluido EA-MPD), Eurostat y FRED.</p>
+        <p><b>Módulos analíticos:</b> Equilibrio conjunto IS-LM, OA-DA, Mundell-Fleming (flotante y fijo), trayectorias con ajuste parcial, Ley de Okun, análisis tornado y Monte Carlo, regla fiscal Schuldenbremse (Art. 115 GG), exportación PDF/PNG/CSV y pipeline ML supervisado con auto-rollback.</p>
         <a class="ie-big-link" href="https://macro-alemania.vercel.app/#t=islm" target="_blank" rel="noopener">Abrir MakroLab (#t=islm) en vivo ↗</a>
       </div>`
   },
   inventa: {
-    url: 'https://inventa-dpzedgxep-juzaki.vercel.app/',
+    url: 'https://inventa-ai-nine.vercel.app',
     html: `
       <div class="ie-hero">
-        <h2>INVENTA — El Cerebro de Compras para tu Empresa</h2>
-        <p>Plataforma SaaS impulsada por IA diseñada para optimizar la gestión de inventarios, anticipar la demanda y automatizar compras empresariales.</p>
+        <h2>INVENTA.AI — El Cerebro de Compras para tu Empresa</h2>
+        <p>Plataforma SaaS impulsada por IA diseñada para optimizar la gestión de inventarios, anticipar la demanda y automatizar compras empresariales (Next.js, TypeScript, Prisma y Capacitor).</p>
         <p><b>Impacto:</b> -35% quiebres de stock, -28% sobrestock, modelos predictivos de abastecimiento y analítica en tiempo real.</p>
         <div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
-          <a class="ie-big-link" href="https://inventa-dpzedgxep-juzaki.vercel.app/" target="_blank" rel="noopener">Abrir en vivo ↗</a>
+          <a class="ie-big-link" href="https://inventa-ai-nine.vercel.app" target="_blank" rel="noopener">Abrir en vivo ↗</a>
           <button class="ie-big-link" style="border:none; cursor:pointer;" onclick="openApp('inventa')">Ver Caso de Estudio 🪟</button>
         </div>
       </div>
@@ -1933,12 +2004,28 @@ const IE_PAGES = {
         <b>Especificaciones:</b> Inteligencia artificial aplicada a compras, dashboards ejecutivos en tiempo real, optimización de capital de trabajo y arquitectura SaaS escalable.
       </div>`
   },
+  godseye: {
+    url: 'https://github.com/Juzakito',
+    html: `
+      <div class="ie-hero">
+        <h2>God's Eye View — Globo 3D OSINT en Tiempo Real + Agente de Voz IA</h2>
+        <p>Simulador estilo satélite espía directamente en el navegador sobre un globo 3D fotorrealista donde las fuentes son públicas y los datos son reales.</p>
+        <p><b>Capas en vivo:</b> Tráfico aéreo, buques marítimos, satélites en órbita, actividad sísmica, tráfico vehicular y cámaras públicas, todo navegable con control por voz manos libres mediante agente IA en tiempo real.</p>
+        <div style="display:flex; gap:10px; margin-top:10px; flex-wrap:wrap;">
+          <button class="ie-big-link" style="border:none; cursor:pointer;" onclick="openApp('contact')">Solicitar Demo ✉️</button>
+          <a class="ie-big-link" href="https://github.com/Juzakito" target="_blank" rel="noopener">Ver Perfil @Juzakito ↗</a>
+        </div>
+      </div>
+      <div style="font-size:12px; color:#527494; line-height:1.6; margin-top:10px;">
+        <b>Stack:</b> JavaScript, Vite, WebGL/3D Globe, feeds OSINT en tiempo real y agente de voz IA · Repositorio privado.
+      </div>`
+  },
   github: {
     url: 'https://github.com/Juzakito',
     html: `
       <div class="ie-hero">
         <h2>GitHub — @Juzakito</h2>
-        <p>Repositorios de código abierto, arquitecturas Fintech y SaaS B2B, simuladores interactivos y este portafolio Windows Vista Aero.</p>
+        <p>Perfil técnico de José González: Kuota App, Portfolio OS (Windows Vista Aero), automatización de perfil en Python SVG y proyectos activos en Fintech, Android/Rust, Econometría e IA.</p>
         <a class="ie-big-link" href="https://github.com/Juzakito" target="_blank" rel="noopener">Ver Perfil en GitHub ↗</a>
       </div>`
   }
@@ -2006,9 +2093,12 @@ function renderExplorer(){
           <div class="fe-tree-item" onclick="openApp('projects')">📁 Proyectos</div>
           <div class="fe-tree-item" onclick="openIETab('kuota')">💳 Kuota.pro</div>
           <div class="fe-tree-item" onclick="openIETab('archify')">🏗️ Auditoría Kuota</div>
-          <div class="fe-tree-item" onclick="openIETab('freemind')">🌱 Free Mind Jardín</div>
+          <div class="fe-tree-item" onclick="openIETab('vigiacall')">🛡️ VigiaCall</div>
+          <div class="fe-tree-item" onclick="openIETab('rustchrome')">🦀 RustChrome</div>
           <div class="fe-tree-item" onclick="openIETab('makrolab')">📊 MakroLab DE</div>
-          <div class="fe-tree-item" onclick="openApp('inventa')">🧠 INVENTA (SaaS)</div>
+          <div class="fe-tree-item" onclick="openIETab('freemind')">🌱 Free Mind Jardín</div>
+          <div class="fe-tree-item" onclick="openApp('inventa')">🧠 INVENTA.AI</div>
+          <div class="fe-tree-item" onclick="openIETab('godseye')">🌐 God's Eye View</div>
           <div class="fe-tree-item" onclick="openApp('gallery')">🖼️ Imágenes</div>
           <div class="fe-tree-title">Equipo</div>
           <div class="fe-tree-item" onclick="openApp('skills')">💻 Disco local (C:)</div>
@@ -2030,6 +2120,16 @@ function renderExplorer(){
             <span>Auditoria_Kuota.url</span>
             <small>Portal Archify</small>
           </div>
+          <div class="fe-file" onclick="openIETab('vigiacall')">
+            ${svgIcon('phone', 40)}
+            <span>VigiaCall.lnk</span>
+            <small>Android + Rust</small>
+          </div>
+          <div class="fe-file" onclick="openIETab('rustchrome')">
+            ${svgIcon('ie', 40)}
+            <span>RustChrome.lnk</span>
+            <small>Browser Rust</small>
+          </div>
           <div class="fe-file" onclick="openIETab('freemind')">
             ${svgIcon('ie', 40)}
             <span>FreeMind_Jardin.url</span>
@@ -2042,8 +2142,13 @@ function renderExplorer(){
           </div>
           <div class="fe-file" onclick="openApp('inventa')">
             ${svgIcon('inventa', 40)}
-            <span>INVENTA</span>
+            <span>INVENTA.AI</span>
             <small>Caso de estudio</small>
+          </div>
+          <div class="fe-file" onclick="openIETab('godseye')">
+            ${svgIcon('computer', 40)}
+            <span>GodsEyeView.lnk</span>
+            <small>Globo 3D + IA</small>
           </div>
           <div class="fe-file" onclick="openApp('notepad')">
             ${svgIcon('notepad', 40)}
@@ -2078,7 +2183,7 @@ function renderExplorer(){
         </div>
       </div>
       <div class="fe-status">
-        <span>12 elementos</span>
+        <span>15 elementos</span>
         <span>C:\\Users\\Jose\\Documents</span>
       </div>
     </div>`;
@@ -2100,7 +2205,7 @@ function renderWMP(){
         </div>
         <div class="wmp-info">
           <div class="wmp-title">Windows Aero Ambient Suite</div>
-          <div class="wmp-artist">José González · Product & Tech Lead</div>
+          <div class="wmp-artist">José González · Co-founder &amp; CTO @ Kuota</div>
           <div style="font-size:11px; color:#8ab5d8; margin-top:2px;">Frutiger Aero 2007 (Remastered)</div>
           <div class="wmp-eq" id="wmp-eq">
             <div class="wmp-bar" style="height:14px;"></div>
@@ -2155,7 +2260,7 @@ function renderGallery(){
 // 8. Text Editor (Notepad)
 const MANIFESTO_TEXT = `======================================================
 SISTEMA INICIADO: JOSÉ GONZÁLEZ
-ROL: PRODUCT MANAGER & TECH LEAD · FINTECH, SAAS B2B E IA
+ROL: CO-FOUNDER & CTO @ KUOTA · PRODUCT & TECH LEAD
 ======================================================
 Estado actual: Construyendo y liderando productos digitales en producción.
 
@@ -2164,10 +2269,13 @@ Si abriste este archivo, buscas algo más que un currículum tradicional.
 Creo firmemente en que la estrategia de producto, la arquitectura técnica y la ejecución empírica son inseparables. No basta con escribir código: hay que diseñar sistemas confiables, medir su impacto real y entregar valor tangible al usuario y al negocio.
 
 Algunos frentes activos en los que vengo trabajando:
-- Kuota (kuota.pro): infraestructura fintech B2B de cobros con QR y link al 1% + IGV vía 360pay para comercios en Perú, respaldada por una arquitectura auditada y documentada en vivo con Archify (auditoria-archify.vercel.app), simulador de conciliación bancaria y controles de seguridad HMAC.
-- Free Mind (freemind-app.vercel.app/app/jardin): ecosistema SaaS B2B y compañero gamificado de autocuidado para universitarios, combinando hábitos diarios, comunidad segura y el protocolo I-CARE (Duty to Warn) para proteger el bienestar estudiantil y el LTV institucional.
-- MakroLab Alemania (macro-alemania.vercel.app): laboratorio macroeconómico interactivo (IS-LM, OA-DA, Schuldenbremse Art. 115 GG, Ley de Okun y Machine Learning) construido sobre series oficiales de Destatis, BCE y Eurostat.
-- INVENTA: plataforma SaaS con IA predictiva para optimizar inventarios y compras empresariales.
+- Kuota (kuota.pro): plataforma fintech B2B para comercios y mypes en Perú — app Android POS con validador Yape/Plin, Kuota Studio en PC, Agentic Commerce (UCP/MCP/AP2) y cobros al 1% + IGV vía 360 Pay con portal técnico auditado en Archify (auditoria-archify.vercel.app).
+- VigiaCall (Android + Rust): identificador de llamadas en vivo, bloqueo anti-spam y escudo SMS anti-phishing con motor nativo en Rust y backend en Cloudflare Workers + D1 / Supabase.
+- RustChrome (Rust Desktop): navegador de escritorio rápido y privado escrito en Rust sobre Win32/WebView2 y GTK3/WebKitGTK.
+- MakroLab Alemania (macro-alemania.vercel.app): laboratorio macroeconómico en un solo HTML (IS-LM, OA-DA, Mundell-Fleming, Monte Carlo, Schuldenbremse Art. 115 GG y pipeline ML supervisado con Destatis, BCE, Eurostat y FRED).
+- Free Mind (freemind-app.vercel.app/app/jardin): ecosistema SaaS B2B y compañero gamificado de autocuidado universitario con protocolo I-CARE.
+- INVENTA.AI (inventa-ai-nine.vercel.app): plataforma SaaS con IA predictiva para optimizar inventarios y compras empresariales.
+- God's Eye View: globo 3D en tiempo real alimentado por fuentes públicas OSINT y control manos libres por voz con IA.
 
 Ejecutando código. Auditando arquitecturas. Validando en el mercado real.
 
@@ -2208,11 +2316,11 @@ function renderSkills(){
     </div>
     <div class="sys-section">
       <h4>Especificaciones del Sistema</h4>
-      <div class="sys-row"><span class="lbl">Sistema Operativo:</span><span class="val">Product Manager, Tech Lead &amp; Scrum Master v3.0</span></div>
-      <div class="sys-row"><span class="lbl">Procesador:</span><span class="val">Ejecución ágil end-to-end en Fintech B2B, SaaS, Econometría e IA</span></div>
-      <div class="sys-row"><span class="lbl">Memoria (RAM):</span><span class="val">Arquitectura de sistemas, conciliación de pagos, validación Lean Startup y producto escalable</span></div>
-      <div class="sys-row"><span class="lbl">Seguridad / Firewall:</span><span class="val">Controles HMAC-SHA256, auditoría técnica Archify y protocolo I-CARE de IA responsable</span></div>
-      <div class="sys-row"><span class="lbl">Alma Mater:</span><span class="val">Universidad Científica del Sur (Laboratorio de Emprendimientos 2026)</span></div>
+      <div class="sys-row"><span class="lbl">Sistema Operativo:</span><span class="val">Co-founder &amp; CTO @ Kuota · Product &amp; Tech Lead v4.0</span></div>
+      <div class="sys-row"><span class="lbl">Procesador:</span><span class="val">Ejecución end-to-end en Fintech B2B, Agentic Commerce, Android/Rust e IA</span></div>
+      <div class="sys-row"><span class="lbl">Memoria (RAM):</span><span class="val">TypeScript, React, Next.js, Rust, Kotlin, Python, Supabase y Cloudflare Workers</span></div>
+      <div class="sys-row"><span class="lbl">Seguridad / Firewall:</span><span class="val">Controles HMAC-SHA256, auditoría Archify, escudo anti-phishing Rust y protocolo I-CARE</span></div>
+      <div class="sys-row"><span class="lbl">Alma Mater:</span><span class="val">Universidad Científica del Sur (Finalista Científica Founders 1G)</span></div>
     </div>
     <div class="sys-section">
       <h4>Evaluación de Experiencia de Windows (WEI)</h4>
@@ -2586,10 +2694,10 @@ const SM_LEFT_ITEMS = [
   {
     id: 'kuota',
     icon: 'shield',
-    title: 'Kuota Payments',
-    desc: 'Fintech B2B · Cobros QR y link al 1% vía 360pay en Perú.',
+    title: 'Kuota · Fintech B2B',
+    desc: 'POS Android, Kuota Studio, Yape/Plin y Agentic Commerce en Perú.',
     ietab: 'kuota',
-    kw: 'kuota pagos fintech 360pay qr cobros'
+    kw: 'kuota pagos fintech 360pay qr cobros agentic studio'
   },
   {
     id: 'archify',
@@ -2600,6 +2708,30 @@ const SM_LEFT_ITEMS = [
     kw: 'archify auditoria arquitectura seguridad hmac kuota'
   },
   {
+    id: 'vigiacall',
+    icon: 'phone',
+    title: 'VigiaCall (Android + Rust)',
+    desc: 'Caller ID, bloqueo anti-spam y escudo SMS anti-phishing.',
+    ietab: 'vigiacall',
+    kw: 'vigiacall android rust kotlin spam caller id sms cloudflare'
+  },
+  {
+    id: 'rustchrome',
+    icon: 'ie',
+    title: 'RustChrome',
+    desc: 'Navegador desktop rápido y privado en Rust (WebView2 / WebKitGTK).',
+    ietab: 'rustchrome',
+    kw: 'rustchrome navegador browser rust desktop privacidad'
+  },
+  {
+    id: 'makrolab',
+    icon: 'projects',
+    title: 'MakroLab Alemania',
+    desc: 'Simulador IS-LM, OA-DA, Mundell-Fleming, Monte Carlo y ML.',
+    ietab: 'makrolab',
+    kw: 'makrolab alemania macro islm oada okun destatis ml'
+  },
+  {
     id: 'freemind',
     icon: 'about',
     title: 'Free Mind · Jardín',
@@ -2608,26 +2740,26 @@ const SM_LEFT_ITEMS = [
     kw: 'freemind jardin autocuidado salud mental icare'
   },
   {
-    id: 'makrolab',
-    icon: 'ie',
-    title: 'MakroLab Alemania',
-    desc: 'Simulador IS-LM, OA-DA, Schuldenbremse y ML (Destatis/BCE).',
-    ietab: 'makrolab',
-    kw: 'makrolab alemania macro islm oada okun destatis'
-  },
-  {
     id: 'inventa',
     icon: 'inventa',
-    title: 'INVENTA',
+    title: 'INVENTA.AI',
     desc: 'SaaS con IA para predicción de demanda y gestión de compras.',
     app: 'inventa',
-    kw: 'inventa ia compras inventario saas'
+    kw: 'inventa ia compras inventario saas nextjs prisma'
+  },
+  {
+    id: 'godseye',
+    icon: 'computer',
+    title: "God's Eye View",
+    desc: 'Globo 3D OSINT en tiempo real con control por voz IA.',
+    ietab: 'godseye',
+    kw: 'gods eye view globo 3d osint satelites vuelos voz ia'
   },
   {
     id: 'projects',
     icon: 'projects',
     title: 'Iniciativas & Proyectos',
-    desc: '5 productos en vivo: Fintech, SaaS B2B, Econometría e IA.',
+    desc: '8 productos: Fintech, Android/Rust, Econometría, 3D e IA.',
     app: 'projects',
     kw: 'proyectos iniciativas portafolio'
   },
@@ -2637,7 +2769,7 @@ const SM_LEFT_ITEMS = [
     title: 'Manifiesto Tech Lead',
     desc: 'Filosofía de producto, arquitectura y visión técnica (vision.txt).',
     app: 'notepad',
-    kw: 'vision.txt manifiesto tech lead scrum'
+    kw: 'vision.txt manifiesto tech lead cto'
   },
   {
     id: 'minesweeper',
@@ -2686,7 +2818,7 @@ startMenu.innerHTML = `
         <a class="sm-link-row" href="https://auditoria-archify.vercel.app" target="_blank" rel="noopener"><span>Auditoría Kuota</span><span class="sm-link-arrow">↗</span></a>
         <a class="sm-link-row" href="https://freemind-app.vercel.app/app/jardin" target="_blank" rel="noopener"><span>Free Mind Jardín</span><span class="sm-link-arrow">↗</span></a>
         <a class="sm-link-row" href="https://macro-alemania.vercel.app/#t=islm" target="_blank" rel="noopener"><span>MakroLab DE</span><span class="sm-link-arrow">↗</span></a>
-        <a class="sm-link-row" href="https://inventa-dpzedgxep-juzaki.vercel.app/" target="_blank" rel="noopener"><span>INVENTA Demo</span><span class="sm-link-arrow">↗</span></a>
+        <a class="sm-link-row" href="https://inventa-ai-nine.vercel.app" target="_blank" rel="noopener"><span>INVENTA.AI</span><span class="sm-link-arrow">↗</span></a>
         <div class="sm-link-row" data-app="about"><span>Sobre Mí</span><span class="sm-link-arrow">↗</span></div>
         <div class="sm-link-row" data-app="contact"><span>Contacto</span><span class="sm-link-arrow">↗</span></div>
         <div class="sm-link-row" data-app="notepad"><span>vision.txt</span><span class="sm-link-arrow">↗</span></div>
@@ -2931,17 +3063,13 @@ function initAppLogic(appId, el, win){
   <span class="cmd-cyan">cls</span>          Limpia la pantalla de la terminal
   <span class="cmd-cyan">exit</span>         Cierra la ventana del símbolo del sistema\n`;
         } else if (cmd === 'whoami'){
-          out.innerHTML += `<span class="cmd-green">jose-gonzalez\\tech-lead</span>
-Nombre: José González
-Rol: Product Manager &amp; Tech Lead · Fintech, SaaS B2B e IA
-Proyectos en vivo: Kuota, Auditoría Kuota, Free Mind, MakroLab DE, INVENTA\n`;
+          out.innerHTML += `<span class="cmd-green">jose-gonzalez\\cto</span>
+Nombre: José González (@Juzakito)
+Rol: ${esc(DATA.titulo)}
+Proyectos (${DATA.projects.length}): ${DATA.projects.map(p => esc(p.nombre)).join(', ')}\n`;
         } else if (cmd === 'projects'){
-          out.innerHTML += `<span class="cmd-yellow">PROYECTOS EN VIVO:</span>
-1. Kuota (Fintech B2B · Cobros 1% vía 360pay) [DESTACADO] -&gt; https://www.kuota.pro
-2. Kuota · Portal Técnico &amp; Auditoría (Archify / Seguridad) -&gt; https://auditoria-archify.vercel.app
-3. Free Mind — Jardín de Autocuidado (SaaS B2B + IA)       -&gt; https://freemind-app.vercel.app/app/jardin
-4. MakroLab · Laboratorio Macro Alemania (IS-LM / ML)      -&gt; https://macro-alemania.vercel.app/#t=islm
-5. INVENTA (SaaS IA Compras &amp; Inventarios)                 -&gt; https://inventa-dpzedgxep-juzaki.vercel.app/\n`;
+          out.innerHTML += `<span class="cmd-yellow">PROYECTOS (${DATA.projects.length}):</span>\n` +
+            DATA.projects.map((p, i) => `${i + 1}. ${esc(p.nombre)} — ${esc(p.subtitulo || '')}${p.url ? ' -> ' + esc(p.url) : ' [Privado · Ficha en IE]'}`).join('\n') + '\n';
         } else if (cmd === 'skills'){
           out.innerHTML += `<span class="cmd-yellow">EVALUACIÓN DE EXPERIENCIA (WEI):</span>\n` +
             DATA.skills.map(s => `- ${esc(s.nombre.padEnd(32, ' '))} [${s.score.toFixed(1)} / 5.9]`).join('\n') + '\n';
@@ -2953,19 +3081,22 @@ Email:    ${DATA.socials.email}\n`;
         } else if (cmd === 'dir'){
           out.innerHTML += ` Directorio de C:\\Users\\Jose\\Documents
 
-17/11/2026  20:30    &lt;DIR&gt;          .
-17/11/2026  20:30    &lt;DIR&gt;          ..
-17/11/2026  20:30    &lt;DIR&gt;          Projects
-17/11/2026  20:30               340 Kuota.url
-17/11/2026  20:30               380 Auditoria_Kuota.url
-17/11/2026  20:30               370 FreeMind_Jardin.url
-17/11/2026  20:30               365 MakroLab_DE.url
-17/11/2026  20:30               360 INVENTA.url
-17/11/2026  20:30             2.840 vision.txt
-17/11/2026  20:30             1.240 Sobre_Mi.txt
-17/11/2026  20:30         3.450.210 Aero_Ambient.wma
-17/11/2026  20:30             4.096 Propiedades.sys
-               9 archivos      3.460.201 bytes
+24/12/2026  03:20    &lt;DIR&gt;          .
+24/12/2026  03:20    &lt;DIR&gt;          ..
+24/12/2026  03:20    &lt;DIR&gt;          Projects
+24/12/2026  03:20               340 Kuota.url
+24/12/2026  03:20               380 Auditoria_Kuota.url
+24/12/2026  03:20               355 VigiaCall.lnk
+24/12/2026  03:20               345 RustChrome.lnk
+24/12/2026  03:20               370 FreeMind_Jardin.url
+24/12/2026  03:20               365 MakroLab_DE.url
+24/12/2026  03:20               360 INVENTA_AI.url
+24/12/2026  03:20               350 GodsEyeView.lnk
+24/12/2026  03:20             3.120 vision.txt
+24/12/2026  03:20             1.480 Sobre_Mi.txt
+24/12/2026  03:20         3.450.210 Aero_Ambient.wma
+24/12/2026  03:20             4.096 Propiedades.sys
+              12 archivos      3.461.771 bytes
                3 carpetas 128.450.914.304 bytes libres\n`;
         } else if (cmd === 'cat vision.txt' || cmd === 'type vision.txt'){
           out.innerHTML += `<span class="cmd-muted">${esc(MANIFESTO_TEXT)}</span>\n`;
